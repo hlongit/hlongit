@@ -354,7 +354,7 @@
         <tspan>software engineering  ×  artificial intelligence</tspan>
         <animate attributeName="clip-path" values="inset(0 100% 0 0);inset(0 0% 0 0)" dur="1.8s" fill="freeze" calcMode="spline" keySplines="0.3 0 0.2 1" begin="0.3s"/>
       </text>
-      <text x="4" y="182" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#8b949e" opacity="0.72">// aviation nerd  ·  vnu-hcmut  ·  iet-08</text>
+      <text x="4" y="182" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#8b949e" opacity="0.72">// aviation nerd  ·  vnu-hcmuit  ·  also-gup</text>
       <rect x="4" y="196" width="212" height="2" rx="1" fill="url(#rule)"/>
     </g>
 
